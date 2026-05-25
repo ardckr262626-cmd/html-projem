@@ -1,0 +1,63 @@
+body {
+  text-align: center;
+  font-size: 17px;
+  color: black;
+  font-family: Arial, "Comic Sans MS", sans-serif;
+  /* Font düzeltildi */
+  margin: 0;
+  padding: 20px;
+}
+
+div {
+  background-color: lightblue;
+  border: 1px solid black;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  /* İki div bloğu teke düşürüldü */
+}
+
+div:hover {
+  background-color: lightgreen;
+  /* Çift noktalı virgül temizlendi */
+  cursor: pointer;
+  transform: scale(1.05);
+  font-size: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 90%;
+}
+
+p {
+  margin: 0;
+  border: 3px solid black;
+  padding: 10px;
+  background-color: white;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  /* İki p bloğu birleştirildi */
+}
+
+p:hover {
+  background-color: rgb(7, 86, 107);
+  cursor: pointer;
+  transform: scale(1.05);
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.2);
+  /* font-size: ; hatası tamamen silindi, sorunsuz çalışır */
+}
+
+/* İç içe yazılan hatalı yerler alt tarafa class olarak taşındı aga */
+p .error {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+p .default {
+  color: gray;
+  font-size: 14px;
+  margin-top: 10px;
+}
